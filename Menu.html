@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inicio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="Estilos1.css">
+    <link rel="stylesheet" type="text/css" href="Estilos2.css">
+    <link rel="stylesheet" type="text/css" href="Estilos3.css">
+
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <span class="menu-btn" onclick="toggleMenu()">☰</span>
+            <h1>Inicio</h1>
+        </header>
+
+        <nav class="floating-menu" id="menu">
+            <a href="Menu.html">Inicio</a>
+            <a href="Servicios.html">Servicios</a>
+            <a href="Contacto.html">Contáctanos</a>
+        </nav>
+
+        <main class="app-content">
+            <section class="hero-section">
+
+    <div class="hero-image">
+        <img src="img/logo.png" alt="Logo Ananda Spa">
+    </div>
+
+    <div class="welcome-text">
+        <h2>Encuentra tu Ananda</h2>
+        <p class="subtitle">Dicha · Serenidad · Equilibrio</p>
+        
+        <p>
+            ¿Cuándo fue la última vez que te detuviste a respirar? En <strong>Ananda Spa</strong> creemos que el autocuidado no es un lujo, sino una necesidad vital para el alma.
+        </p>
+        <p>
+            Hemos diseñado un santuario donde el silencio, los aromas naturales y el tacto profesional se combinan para llevarte a un estado de paz absoluta. 
+        </p>
+        
+        <div class="cta-container">
+            <a href="GaleriaSpa.html" class="btn-spa">Explorar Experiencias</a>
+        </div>
+    </div>
+
+</section>
+	<!-- BENEFICIOS -->
+<section class="beneficios">
+
+    <h3 class="section-title">¿Por qué elegir Ananda Spa?</h3>
+
+    <div class="beneficios-grid">
+
+        <div class="beneficio-card">
+            <h4>🌿 Ambiente Natural</h4>
+            <p>Espacios diseñados para armonizar cuerpo y mente.</p>
+        </div>
+
+        <div class="beneficio-card">
+            <h4>💆 Terapeutas Certificados</h4>
+            <p>Profesionales especializados en técnicas relajantes.</p>
+        </div>
+
+        <div class="beneficio-card">
+            <h4>✨ Productos Premium</h4>
+            <p>Aromaterapia y cosmética orgánica de alta calidad.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="destacados">
+
+    <h3 class="section-title">Experiencias Destacadas</h3>
+
+    <div class="destacados-grid">
+
+        <div class="destacado-card">
+           
+            <h4>Masaje Sueco</h4>
+            <p>Relajación profunda y alivio muscular.</p>
+        </div>
+
+        <div class="destacado-card">
+            
+            <h4>Facial Hidratante</h4>
+            <p>Piel luminosa y rejuvenecida.</p>
+        </div>
+
+        <div class="destacado-card">
+            
+            <h4>Ritual Corporal</h4>
+            <p>Desintoxicación total.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</section>
+
+<!-- LLAMADO A ACCIÓN -->
+<section class="cta-final">
+
+    <h3>Regálate un momento de paz</h3>
+    <p>Reserva hoy tu experiencia de bienestar</p>
+
+    <a href="Contacto.html" class="btn-spa grande">Reservar Ahora</a>
+
+</section>
+
+
+
+            
+        </main>
+    </div>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <script>
+        function toggleMenu(){
+            document.getElementById("menu").classList.toggle("active");
+            document.getElementById("overlay").classList.toggle("active");
+        }
+    </script>
+</body>
+</html>

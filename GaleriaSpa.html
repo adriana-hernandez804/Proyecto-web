@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Galería</title>
+	<link rel="stylesheet" type="text/css" href="Estilos1.css">
+	<link rel="stylesheet" type="text/css" href="Estilos2.css">
+	<link rel="stylesheet" type="text/css" href="Estilos3.css"><!--Estilos galeria-->
+</head>
+<body>
+	<div class="app-container">
+		<header class="app-header">
+			<span class="menu-btn" onclick="toggleMenu()">☰</span>
+			<h1>Galería Spa</h1>
+		</header>
+		<nav class="floating-menu" id="menu">
+			<a href="Menu.html">Inicio</a>
+			<a href="GaleriaSpa.html">Galería</a>
+			<a href="Contacto.html">Contactanos</a>
+		</nav>
+		<main class="app-content">
+			<h2>Ananda Spa</h2>
+			<div id="gallery">
+				<figure>
+			        <img src="img/spa1.jpg" alt="Relajación Profunda">
+			        <figcaption>Masaje Craneofacial</figcaption>
+			    </figure>
+				<figure>
+			        <img src="img/spa2.jpg" alt="Relajación">
+			        <figcaption>Cabina doble</figcaption>
+			    </figure>
+
+				<figure>
+			        <img src="img/spa3.jpg" alt="Relajación1">
+			        <figcaption>Renovación Corporal</figcaption>
+			    </figure>
+
+				<figure>
+			        <img src="img/spa4.jpg" alt="Relajación2">
+			        <figcaption>Detalle de batas y velas</figcaption>
+			    </figure>
+
+				<figure>
+			        <img src="img/spa5.jpg" alt="Relajación3">
+			        <figcaption>Piedras calientes</figcaption>
+			    </figure>
+				<figure>
+			        <img src="img/spa6.jpg" alt="Relajación4">
+			        <figcaption>Hidroterapia</figcaption>
+			    </figure>
+				
+				
+			</div>
+
+			<!--Efecto galeria modal-->
+			<div id="galleryModal" class="gallery-modal">
+				<span class="close-modal" onclick="closeModal()">X</span>
+				<img id="modalImage">
+					
+				
+				
+			</div>
+		</main>
+	</div>
+	<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+		<script>
+			function toggleMenu(){
+				document.getElementById("menu").classList.toggle("active");
+				document.getElementById("overlay").classList.toggle("active");
+			}
+
+			const modal= document.getElementById("galleryModal");
+			const modalImagen=document.getElementById("modalImage");
+
+			document.querySelectorAll("#gallery img").forEach(img=> {
+				img.addEventListener("click", () => {
+					modalImagen.src=img.src;
+					modal.classList.add("active");
+
+				})
+			});
+
+			function closeModal(){
+				modal.classList.remove("active");
+			}
+		</script>
+	</div>
+	
+</body>
+</html>

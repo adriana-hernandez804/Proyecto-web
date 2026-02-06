@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" type="text/css" href="Estilos1.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="content-box">
+            <div class="flex-layout">
+                <div class="form-side">
+                    <h2>Contacto</h2>
+                    <form id="contactForm">
+                        <label>Nombre</label>
+                        <input type="text" id="usuario" placeholder="Ingresa tu nombre">
+
+                        <label>Correo Electrónico</label>
+                        <input type="text" id="correo" placeholder="Ingresa tu correo">
+
+                        <label>Teléfono</label>
+                        <input type="text" id="telefono" placeholder="Ingresa tu teléfono">
+
+                        <label>Dudas</label>
+                        <input type="text" id="dudas" placeholder="Deja tus dudas aquí">
+
+                        <button type="button" id="enviarBtn">Enviar</button>
+                    </form>
+                    <p id="mensajeExito" style="display:none; color:green; font-weight:bold; margin-top:15px; text-align:center;">
+                        Enviado exitosamente
+                    </p>
+                </div>
+
+                <div class="map-side">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.6053!2d-98.1915!3d19.0372!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc0ef28c70f7d%3A0x869b2742967f6517!2sCalle%2024%20Sur%20512%2C%20Azc%C3%A1rate%2C%2072501%20Puebla%2C%20Pue.!5e0!3m2!1ses!3smx!4v1700000000000" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="direction-bar">
+            <div class="address-content">
+                <span class="pin-icon">📍</span>
+                <div>
+                    <h3>Dirección</h3>
+                    <p>Calle 24 Sur 512, Azcarate</p>
+                    <p>72501 Puebla, Pue.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("enviarBtn").addEventListener("click", function() {
+            let fields = ["usuario", "correo", "telefono", "dudas"];
+            let empty = fields.some(id => document.getElementById(id).value.trim() === "");
+
+            if (empty) {
+                alert("Por favor completa todos los campos");
+            } else {
+                document.getElementById("mensajeExito").style.display = "block";
+                document.getElementById("contactForm").reset();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,331 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Seoge UI', Roboto, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #FEFAE0; /* Beige muy claro para el fondo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container{
+    width: 100%;
+    max-width: 360px;
+    padding: 15px;
+
+}
+
+.login-box{
+    background-color: #fff;
+    padding: 28px 22px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+}
+
+
+.login-box h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color:#2b2b2b;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+
+.login-box label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+    color: #403D3C;
+
+}
+
+
+.login-box input{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 14px;
+    background-color: #f1f3ff;
+    font-size: 15px;
+    outline: none;
+
+}
+
+.login-box input:focus{
+    background-color: #e72eaff;
+    box-shadow: 0 0 0 2px #5f6cff;
+}
+
+.login-box button{
+    width: 100%;
+    padding: 14px;
+    background-color: #606C38;
+    border: none;
+    border-radius: 16px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2 ease;
+}
+
+.login-box button:active{
+    transform: scale(0.97);
+    box-shadow: 0 8px 20px rgba(95, 108, 255, 0.5);
+
+}
+
+.mensaje{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #8a8a8a;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.main-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CAJA BLANCA SUPERIOR */
+.content-box {
+    background-color: #fff;
+    padding: 40px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* LAYOUT FLEX (Formulario a la izquierda, Mapa a la derecha) */
+.flex-layout {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.form-side, .map-side {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* TIPOGRAFÍA Y TÍTULOS */
+h2 {
+    text-align: left;
+    margin-bottom: 25px;
+    color: #283618; /* Verde muy oscuro */
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #606C38;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* INPUTS */
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #E9EDC9;
+    border-radius: 12px;
+    background-color: #fcfcfc;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border: 1px solid #606C38;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(96, 108, 56, 0.2);
+}
+
+/* MAPA */
+.map-side iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    border-radius: 15px;
+    border: none;
+    filter: grayscale(0.2); /* Toque estético para el spa */
+}
+
+/* BOTÓN */
+button {
+    width: 100%;
+    padding: 16px;
+    background-color: #606C38; /* Verde Olivo */
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background-color: #283618;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* BARRA DE DIRECCIÓN INFERIOR */
+.direction-bar {
+    background-color: #283618; /* Verde profundo */
+    color: #FEFAE0;
+    padding: 25px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.address-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pin-icon {
+    font-size: 35px;
+}
+
+.info-text h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+    color: #DDA15E; /* Un tono madera/dorado para resaltar */
+}
+
+.info-text p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .flex-layout {
+        flex-direction: column;
+    }
+    .content-box {
+        padding: 20px;
+    }
+    h2 {
+        text-align: center;
+    }
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* Logo */
+.hero-image img {
+    width: 140px;
+    height: auto;
+    border-radius: 50%;
+
+}
+
+/* Texto */
+.welcome-text {
+    max-width: 500px;
+}
+
+.section-title {
+    text-align: center;
+    margin: 50px 0 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* BENEFICIOS */
+.beneficios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.beneficio-card {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* DESTACADOS */
+.destacados-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.destacado-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.1);
+    text-align: center;
+}
+
+.destacado-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TESTIMONIOS */
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.testimonio-card {
+    background: #eef2ec;
+    padding: 20px;
+    border-radius: 12px;
+    font-style: italic;
+}
+
+/* CTA FINAL */
+.cta-final {
+    background: #6a7b42;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 50px;
+}
+
+.btn-spa.grande {
+    font-size: 18px;
+    padding: 14px 30px;
+}
+

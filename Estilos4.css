@@ -1,0 +1,122 @@
+.servicios-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.categoria-titulo {
+    color: #606C38;
+    font-family: 'Playfair Display', serif;
+    margin: 40px 0 20px;
+    text-align: left;
+    border-bottom: 1px solid #E9EDC9;
+    padding-bottom: 10px;
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.servicio-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.servicio-card:hover {
+    transform: translateY(-5px);
+}
+
+.servicio-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.servicio-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.servicio-info h3 {
+    font-size: 1.2rem;
+    color: #283618;
+    margin-bottom: 10px;
+}
+
+.servicio-info p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+    height: 40px; /* Alinea los textos */
+}
+
+.btn-precio {
+    background-color: #606C38;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-precio:hover {
+    background-color: #283618;
+}
+
+/* ==========================
+   HEADER DENTRO DE SERVICIOS
+========================== */
+
+/* Header general */
+.servicios-container .app-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 20px;
+    background-color: #606C38;
+    color: white;
+    position: relative;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+/* Contenedor titulo + logo */
+.servicios-container .header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+/* Logo */
+.servicios-container .logo-header {
+    width: 45px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Titulo */
+.servicios-container .app-header h1 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+/* Botón menú */
+.servicios-container .menu-btn {
+    position: absolute;
+    left: 20px;
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+}

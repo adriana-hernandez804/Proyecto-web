@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Servicios</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="Estilos1.css">
+    <link rel="stylesheet" href="Estilos2.css">
+    <link rel="stylesheet" href="Estilos3.css">
+    <link rel="stylesheet" href="Estilos4.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    
+    <header class="app-header">
+        <span class="menu-btn" onclick="toggleMenu()">☰</span>
+        <h1>Servicios</h1>
+    </header>
+
+    
+    <main class="app-content">
+
+        <!-- INTRO -->
+        <section class="intro-servicios">
+            <h2>Nuestras Experiencias</h2>
+            <p class="subtitle">Tratamientos diseñados para tu bienestar</p>
+        </section>
+
+       
+        <section class="categoria">
+
+            <h3 class="categoria-titulo">Masajes Relajantes</h3>
+
+            <div class="grid-servicios">
+
+                <article class="servicio-card">
+                    <img src="img/masaje.jpg" alt="Masaje Sueco">
+                    <div class="servicio-info">
+                        <h4>Masaje Sueco</h4>
+                        <p>Relajación profunda para eliminar el estrés acumulado.</p>
+                        <button class="btn-precio">$850.00</button>
+                    </div>
+                </article>
+
+                <article class="servicio-card">
+                    <img src="img/piedras.jpg" alt="Masaje con piedras calientes">
+                    <div class="servicio-info">
+                        <h4>Piedras Calientes</h4>
+                        <p>Terapia térmica que equilibra tus centros de energía.</p>
+                        <button class="btn-precio">$1,200.00</button>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+      
+        <section class="categoria">
+
+            <h3 class="categoria-titulo">Cuidado Facial</h3>
+
+            <div class="grid-servicios">
+
+                <article class="servicio-card">
+                    <img src="img/limpieza.jpg" alt="Facial hidratante">
+                    <div class="servicio-info">
+                        <h4>Limpieza Hidratante</h4>
+                        <p>Devuelve la luminosidad y frescura a tu piel.</p>
+                        <button class="btn-precio">$650.00</button>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        
+        <section class="categoria">
+
+            <h3 class="categoria-titulo">Rituales de Cuerpo</h3>
+
+            <div class="grid-servicios">
+
+                <article class="servicio-card">
+                    <img src="img/lodo.jpg" alt="Envoltura corporal de lodo">
+                    <div class="servicio-info">
+                        <h4>Envoltura de Lodo</h4>
+                        <p>Desintoxicación y suavidad total para tu cuerpo.</p>
+                        <button class="btn-precio">$1,500.00</button>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <script>
+        function toggleMenu(){
+            document.getElementById("menu").classList.toggle("active");
+            document.getElementById("overlay").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>
